@@ -16,7 +16,7 @@ const DISTANCE_LABELS: Record<string, string> = {
 
 const SOURCE_LABELS: Record<string, string> = {
   editoriale: 'Editoriale', utente: 'Utente', aims: 'AIMS',
-  fidal: 'FIDAL', podisti: 'Podisti.Net',
+  fidal: 'FIDAL',
 }
 
 /** Riga della vista public.race_duplicate_candidates (una coppia A/B). */
